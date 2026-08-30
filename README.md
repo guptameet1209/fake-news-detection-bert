@@ -1,10 +1,10 @@
-# 🔍 Fake News Detector — BERT + HuggingFace
+# Fake News Detector — BERT + HuggingFace
 
 An end-to-end **NLP project** that fine-tunes `bert-base-uncased` for **binary fake-news classification** and serves predictions via a Streamlit web app.
 
 ---
 
-## ✨ Features
+## Features
 
 | Area | Details |
 |---|---|
@@ -17,7 +17,7 @@ An end-to-end **NLP project** that fine-tunes `bert-base-uncased` for **binary f
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 fake-news-detector/
@@ -44,7 +44,7 @@ fake-news-detector/
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1 — Clone & install dependencies
 
@@ -73,24 +73,24 @@ python train.py
 
 Expected output:
 ```
-🖥️   Using device : cuda
-📂  Loading dataset …
+Using device : cuda
+Loading dataset …
    Total samples : 44,898
-🔧  Preprocessing text …
-🤗  Loading tokenizer : bert-base-uncased
-🚀  Fine-tuning for 3 epoch(s) …
+Preprocessing text …
+Loading tokenizer : bert-base-uncased
+Fine-tuning for 3 epoch(s) …
 
 ── Epoch 1/3 ──────────────────────
    Train  loss=0.1823  acc=0.9321
    Val    loss=0.0741  acc=0.9784  prec=0.9785  rec=0.9784  f1=0.9784
-   ✅  Model saved to 'model' (val F1=0.9784)
+   Model saved to 'model' (val F1=0.9784)
 ...
 TEST SET RESULTS
   Accuracy  : 0.9851
   F1-score  : 0.9851
 ```
 
-> ⏱️ Training takes ~15–30 min on a GPU, or 2–4 hours on CPU.  
+> Training takes ~15–30 min on a GPU, or 2–4 hours on CPU.
 > Reduce `max_samples` in `CONFIG` to speed up experimentation.
 
 ### 4 — Run the web app
@@ -113,7 +113,7 @@ python predict.py --file data/sample_news.csv --output results.csv
 
 ---
 
-## 🧠 How It Works
+## How It Works
 
 ```
 Raw Text
@@ -143,7 +143,7 @@ Softmax → FAKE probability | REAL probability
 
 ---
 
-## 📊 Expected Results
+## Expected Results
 
 | Metric | Score |
 |--------|-------|
@@ -156,7 +156,7 @@ Softmax → FAKE probability | REAL probability
 
 ---
 
-## ⚙️ Configuration
+## Configuration
 
 All hyperparameters live in the `CONFIG` dict at the top of `train.py`:
 
@@ -172,7 +172,7 @@ CONFIG = {
 
 ---
 
-## 🔧 Tech Stack
+## Tech Stack
 
 - **Python 3.10+**
 - **PyTorch** — tensor operations, autograd, GPU support
@@ -183,7 +183,7 @@ CONFIG = {
 
 ---
 
-## 💡 Interview Talking Points
+## Interview Talking Points
 
 1. **Why BERT?** BERT is bidirectional — it reads context from both left and right, making it powerful for semantic tasks like fake-news detection.
 2. **Fine-tuning vs. training from scratch** — We reuse 110M pre-trained parameters and only update them slightly (2e-5 lr) on domain-specific data.
@@ -194,6 +194,6 @@ CONFIG = {
 
 ---
 
-## 📄 License
+## License
 
 MIT — feel free to use for learning and interviews.
